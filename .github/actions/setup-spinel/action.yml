@@ -11,13 +11,13 @@ inputs:
     default: matz/spinel
   ref:
     description: >-
-      Commit SHA to build: the one a Spinel release names, here 2026.10.25's,
+      Commit SHA to build: the one a Spinel release names, here 2026.11.29's,
       so the toolchain is one anybody can install. A tag or branch would make
       both the cache key and the revision check lie about what is installed,
       so the release is pinned by its commit — which, fetched without the tag,
       names its release `unreleased`.
     required: false
-    default: 2814693f6e86b5c0427d9e7a0a7464eba462c64f
+    default: 355f03cb3c2b2fa2ce345dce8986419a0e8b815d
   prefix:
     description: Install prefix. `<prefix>/bin` holds the executables.
     required: false
