@@ -4,6 +4,8 @@ require "sumitsubo/source/language"
 require "sumitsubo/source/language/prose"
 require "sumitsubo/source/language/ruby"
 require "sumitsubo/source/language/rust"
+require "sumitsubo/grammar"
+require "sumitsubo/specification/parser/markdown"
 
 # What this test carries, built the way `bin/sumi.rb` builds it. A signature is
 # read as the language it names, so `fmt` is handed the readings even though it
@@ -13,8 +15,6 @@ LANGUAGES = Sumitsubo::Source::Language.new([
   Sumitsubo::Source::Language::Rust.new(Sumitsubo::Grammar),
   Sumitsubo::Source::Language::Prose.new
 ])
-require "sumitsubo/grammar"
-require "sumitsubo/specification/parser/markdown"
 
 cli = Sumitsubo::CLI.new(
   Sumitsubo::BUILD_REV, LANGUAGES,

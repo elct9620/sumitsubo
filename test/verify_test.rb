@@ -4,6 +4,8 @@ require "sumitsubo/source/language"
 require "sumitsubo/source/language/prose"
 require "sumitsubo/source/language/ruby"
 require "sumitsubo/source/language/rust"
+require "sumitsubo/grammar"
+require "sumitsubo/specification/parser/markdown"
 
 # What this test carries, built the way `bin/sumi.rb` builds it: a reading is
 # handed the grammar it puts its queries to.
@@ -12,8 +14,6 @@ LANGUAGES = Sumitsubo::Source::Language.new([
   Sumitsubo::Source::Language::Rust.new(Sumitsubo::Grammar),
   Sumitsubo::Source::Language::Prose.new
 ])
-require "sumitsubo/grammar"
-require "sumitsubo/specification/parser/markdown"
 
 # A run is handed what this build carries, the way `bin/sumi.rb` hands it. This
 # file already crosses into the binding through the languages, so the grammar
