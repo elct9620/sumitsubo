@@ -49,7 +49,7 @@ module Sumitsubo
       # Whether this mechanism can be asked anything more: one that could not
       # be read as a whole answers the first time and is passed over after.
       def broken?(mechanism)
-        !@broken[mechanism.specification].nil?
+        @broken.key?(mechanism.specification)
       end
 
       # Every statement this mechanism declares, or nil where its

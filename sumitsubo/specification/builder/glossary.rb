@@ -112,11 +112,14 @@ module Sumitsubo
         def heading(block)
           return beside(block) if @holding == INCLUDES && block.level > REJECTS
 
+          # Qualified: where a `case` answers a value, Spinel 2026.11.29 never
+          # matches a `when` naming a bare constant another class also
+          # defines, and Behavior defines TITLE.
           case block.level
-          when TITLE then titled(block)
-          when SECTION then section(block)
-          when TERM then term(block)
-          when REJECTS then rejects(block)
+          when Glossary::TITLE then titled(block)
+          when Glossary::SECTION then section(block)
+          when Glossary::TERM then term(block)
+          when Glossary::REJECTS then rejects(block)
           end
         end
 
