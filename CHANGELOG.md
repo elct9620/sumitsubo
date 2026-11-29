@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.0-preview16](https://github.com/elct9620/sumitsubo/compare/v0.1.0-preview15...v0.1.0-preview16) (2026-11-29)
+
+
+### Bug Fixes
+
+* read glossaries and build mechanism tests under Spinel 2026.11.29 ([31c8587](https://github.com/elct9620/sumitsubo/commit/31c85873305f5a98e18f707da3657a77c134ef5a))
+
 ## [0.1.0-preview15](https://github.com/elct9620/sumitsubo/compare/v0.1.0-preview14...v0.1.0-preview15) (2026-10-28)
 
 
